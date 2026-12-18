@@ -1,0 +1,30 @@
+{
+  "multiple": {
+    "trace_id": "8a110e8da5be2d633851622f232a1538",
+    "case": "eval-02",
+    "attempt": 1,
+    "step": 1,
+    "config": "baseline"
+  },
+  "rag": {
+    "trace_id": "7dd39250373736fbb0fe8995b95873f4",
+    "case": "eval-04",
+    "attempt": 1,
+    "step": 1,
+    "config": "baseline"
+  },
+  "recovery": {
+    "trace_id": "a56a14a4d53901236703e282d18d99f8",
+    "case": "extra-05",
+    "attempt": 1,
+    "step": 2,
+    "config": "baseline"
+  },
+  "limit": {
+    "trace_id": "23d199a32050b5bcc9141b088918b89d",
+    "case": "extra-09",
+    "attempt": 1,
+    "step": 1,
+    "config": "baseline"
+  }
+}

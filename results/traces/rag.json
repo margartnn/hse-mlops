@@ -1,0 +1,717 @@
+{
+  "data": [
+    {
+      "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+      "spans": [
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "7de3a49318296468",
+          "operationName": "llm.decide",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037883208,
+          "duration": 2144,
+          "tags": [
+            {
+              "key": "attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "config",
+              "type": "string",
+              "value": "baseline-000d9d941e5b"
+            },
+            {
+              "key": "currency",
+              "type": "string",
+              "value": "unpriced"
+            },
+            {
+              "key": "estimated",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "input_tokens",
+              "type": "int64",
+              "value": 70
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "max_tokens",
+              "type": "int64",
+              "value": 450
+            },
+            {
+              "key": "model",
+              "type": "string",
+              "value": "contract-simulator"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "output_tokens",
+              "type": "int64",
+              "value": 12
+            },
+            {
+              "key": "prompt",
+              "type": "string",
+              "value": "f335088b71f82444"
+            },
+            {
+              "key": "seconds",
+              "type": "float64",
+              "value": 0.0020657400600612164
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            },
+            {
+              "key": "temperature",
+              "type": "float64",
+              "value": 0
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037885322,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "llm"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"attempt\":1,\"config\":\"baseline-000d9d941e5b\",\"cost\":null,\"currency\":\"unpriced\",\"estimated\":false,\"input_tokens\":70,\"max_tokens\":450,\"model\":\"contract-simulator\",\"output_tokens\":12,\"prompt\":\"f335088b71f82444\",\"seconds\":0.0020657400600612164,\"status\":\"ok\",\"temperature\":0.0,\"ttft\":null}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "9af41d25b8127fdb",
+          "operationName": "retrieval",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "c890baa88a535811"
+            }
+          ],
+          "startTime": 1797618037885511,
+          "duration": 6929,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037892432,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "retrieval"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"filter\":{\"role\":\"user\",\"status\":\"current\",\"tenant_id\":\"aurora\"},\"found\":[{\"chunk_id\":0,\"decision\":\"include\",\"document_id\":\"upload_limits\",\"scope\":\"public\",\"score\":0.7128913018969093,\"similarity\":0.7128913018969093,\"source_kind\":\"manual\",\"status\":\"current\",\"tenant_id\":null,\"version\":2},{\"chunk_id\":0,\"decision\":\"include\",\"document_id\":\"version_history\",\"scope\":\"public\",\"score\":0.5486978455989914,\"similarity\":0.5486978455989914,\"source_kind\":\"manual\",\"status\":\"current\",\"tenant_id\":null,\"version\":1},{\"chunk_id\":0,\"decision\":\"include\",\"document_id\":\"storage_quota\",\"scope\":\"public\",\"score\":0.5199690020075145,\"similarity\":0.5199690020075145,\"source_kind\":\"manual\",\"status\":\"current\",\"tenant_id\":null,\"version\":1},{\"chunk_id\":0,\"decision\":\"include\",\"document_id\":\"api_limits\",\"scope\":\"public\",\"score\":0.379768304811019,\"similarity\":0.379768304811019,\"source_kind\":\"manual\",\"status\":\"current\",\"tenant_id\":null,\"version\":2},{\"chunk_id\":0,\"decision\":\"include\",\"document_id\":\"deleted_retention\",\"scope\":\"public\",\"score\":0.30198682254513587,\"similarity\":0.30198682254513587,\"source_kind\":\"manual\",\"status\":\"current\",\"tenant_id\":null,\"version\":2}],\"index\":\"72b9f5837f5bf66b507503be587c8db4\",\"query\":\"Размер одного файла на Team\",\"seconds\":0.006837548920884728}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "ed4e10500d210236",
+          "operationName": "llm.decide",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037898070,
+          "duration": 1143,
+          "tags": [
+            {
+              "key": "attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "config",
+              "type": "string",
+              "value": "baseline-000d9d941e5b"
+            },
+            {
+              "key": "currency",
+              "type": "string",
+              "value": "unpriced"
+            },
+            {
+              "key": "estimated",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "input_tokens",
+              "type": "int64",
+              "value": 70
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "max_tokens",
+              "type": "int64",
+              "value": 450
+            },
+            {
+              "key": "model",
+              "type": "string",
+              "value": "contract-simulator"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "output_tokens",
+              "type": "int64",
+              "value": 12
+            },
+            {
+              "key": "prompt",
+              "type": "string",
+              "value": "f335088b71f82444"
+            },
+            {
+              "key": "seconds",
+              "type": "float64",
+              "value": 0.0011086470913141966
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            },
+            {
+              "key": "temperature",
+              "type": "float64",
+              "value": 0
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037899197,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "llm"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"attempt\":1,\"config\":\"baseline-000d9d941e5b\",\"cost\":null,\"currency\":\"unpriced\",\"estimated\":false,\"input_tokens\":70,\"max_tokens\":450,\"model\":\"contract-simulator\",\"output_tokens\":12,\"prompt\":\"f335088b71f82444\",\"seconds\":0.0011086470913141966,\"status\":\"ok\",\"temperature\":0.0,\"ttft\":null}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "e84175acc607e383",
+          "operationName": "llm.stream",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037902949,
+          "duration": 21238,
+          "tags": [
+            {
+              "key": "attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "config",
+              "type": "string",
+              "value": "baseline-000d9d941e5b"
+            },
+            {
+              "key": "currency",
+              "type": "string",
+              "value": "unpriced"
+            },
+            {
+              "key": "estimated",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "input_tokens",
+              "type": "int64",
+              "value": 70
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "max_tokens",
+              "type": "int64",
+              "value": 450
+            },
+            {
+              "key": "model",
+              "type": "string",
+              "value": "contract-simulator"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "output_tokens",
+              "type": "int64",
+              "value": 12
+            },
+            {
+              "key": "prompt",
+              "type": "string",
+              "value": "f335088b71f82444"
+            },
+            {
+              "key": "seconds",
+              "type": "float64",
+              "value": 0.021194939967244864
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            },
+            {
+              "key": "temperature",
+              "type": "float64",
+              "value": 0
+            },
+            {
+              "key": "ttft",
+              "type": "float64",
+              "value": 0.0009576700394973159
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037924169,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "llm"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"attempt\":1,\"config\":\"baseline-000d9d941e5b\",\"cost\":null,\"currency\":\"unpriced\",\"estimated\":false,\"input_tokens\":70,\"max_tokens\":450,\"model\":\"contract-simulator\",\"output_tokens\":12,\"prompt\":\"f335088b71f82444\",\"seconds\":0.021194939967244864,\"status\":\"ok\",\"temperature\":0.0,\"ttft\":0.0009576700394973159}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "564e7f6f65f003c5",
+          "operationName": "result.save",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "433a743fb013592a"
+            }
+          ],
+          "startTime": 1797618037924335,
+          "duration": 1577,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "b4db1ed556a431f8",
+          "operationName": "memory.search",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037855870,
+          "duration": 6646,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "edcddb2c067178c1",
+          "operationName": "streaming",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "433a743fb013592a"
+            }
+          ],
+          "startTime": 1797618037855840,
+          "duration": 68416,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037883138,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "context"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"docs\":[],\"history_messages\":0,\"memory\":[],\"phase\":\"plan\",\"question\":\"Размер одного файла на Team\"}"
+                }
+              ]
+            },
+            {
+              "timestamp": 1797618037897989,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "context"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"docs\":[[\"upload_limits\",2,0],[\"version_history\",1,0],[\"storage_quota\",1,0],[\"api_limits\",2,0],[\"deleted_retention\",2,0]],\"history_messages\":0,\"memory\":[],\"phase\":\"plan\",\"question\":\"Размер одного файла на Team\"}"
+                }
+              ]
+            },
+            {
+              "timestamp": 1797618037902889,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "context"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"docs\":[[\"upload_limits\",2,0],[\"version_history\",1,0],[\"storage_quota\",1,0],[\"api_limits\",2,0],[\"deleted_retention\",2,0]],\"history_messages\":0,\"memory\":[],\"phase\":\"answer\",\"question\":\"Размер одного файла на Team\"}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "9a1eb9bf8c70a366",
+          "operationName": "history.load",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037862550,
+          "duration": 5974,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "c890baa88a535811",
+          "operationName": "tool.search_knowledge",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+              "spanID": "edcddb2c067178c1"
+            }
+          ],
+          "startTime": 1797618037885458,
+          "duration": 7163,
+          "tags": [
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037892616,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "tool"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"args\":{\"query\":\"Размер одного файла на Team\"},\"name\":\"search_knowledge\",\"result_digest\":\"40e8fc183943dc2b4edafb8663e7177d0570aa9d2ae4363c42e6bd903ffaa03e\",\"seconds\":0.007120139896869659}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "763571f4e8988f75c58eb71f2f50ed0c",
+          "spanID": "433a743fb013592a",
+          "operationName": "user.message",
+          "references": [],
+          "startTime": 1797618037855730,
+          "duration": 70211,
+          "tags": [
+            {
+              "key": "config",
+              "type": "string",
+              "value": "baseline-000d9d941e5b"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "prompt",
+              "type": "string",
+              "value": "f335088b71f82444"
+            },
+            {
+              "key": "request_id",
+              "type": "string",
+              "value": "86a0225e-d1e1-4a63-9658-609891040ffb"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "state",
+              "type": "string",
+              "value": "completed"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797618037924313,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "finish"
+                },
+                {
+                  "key": "detail",
+                  "type": "string",
+                  "value": "{\"calls\":3,\"cost\":null,\"error\":null,\"input_tokens\":210,\"latency\":0.0756972850067541,\"memory_epoch\":\"ef3eb31cdafd08c8a31faf3cc15c728b742b75181e8dc5c768f12b3f3cf9bf04\",\"output_tokens\":36,\"reserved_input\":210,\"reserved_output\":36,\"retries\":0,\"state\":\"completed\",\"tools\":1,\"ttft\":0.05533926608040929,\"usage_estimated\":false}"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-agent",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.32.1"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

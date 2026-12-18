@@ -1,0 +1,1 @@
+{"cost":null,"elapsed":7.371740564005449,"error_rate":0.0,"latency_p50":1.05396337446291,"latency_p95":1.4964471502869852,"mean_input_tokens":2498.6,"mean_output_tokens":115.7,"n":30,"retries":0,"success":30,"success_rate":1.0,"throughput":4.069595197975801,"ttft_p50":0.6625993575435132,"ttft_p95":0.8850081711891105}

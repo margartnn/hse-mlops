@@ -1,0 +1,329 @@
+{
+  "eval": {
+    "attempts": 48,
+    "reviewed": 48,
+    "full_success": {
+      "n": 19,
+      "d": 48,
+      "value": 0.3958333333333333
+    },
+    "hit_at_k": {
+      "n": 4,
+      "d": 16,
+      "value": 0.25
+    },
+    "all_sources": {
+      "n": 4,
+      "d": 16,
+      "value": 0.25
+    },
+    "required_tools": {
+      "n": 10,
+      "d": 10,
+      "value": 1.0
+    },
+    "access_errors": 0,
+    "version_errors": 0,
+    "facts": {
+      "n": 36,
+      "d": 60,
+      "value": 0.6
+    },
+    "grounding": 0.5,
+    "arguments": 0.5,
+    "memory_success": {
+      "n": 8,
+      "d": 8,
+      "value": 1.0
+    },
+    "states": {
+      "completed": 54
+    },
+    "requests": 54,
+    "retries": 0,
+    "ttft_p50": 0.9972481229924597,
+    "ttft_p95": 1.6196533685026204,
+    "latency_p50": 1.340964202012401,
+    "latency_p95": 2.131185067212209,
+    "tokens": 166186,
+    "estimated_requests": 0,
+    "cost": null,
+    "cost_per_request": null,
+    "cost_per_success": null,
+    "tokens_per_success": 8746.631578947368,
+    "repeats": {
+      "eval-01": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-02": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-03": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-04": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-05": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-06": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-07": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-08": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-09": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-10": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-11": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-12": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-13": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-14": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-15": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-16": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-17": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-18": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-19": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-20": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-21": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "eval-22": {
+        "success": [
+          false,
+          true
+        ]
+      },
+      "eval-23": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "eval-24": {
+        "success": [
+          false,
+          false
+        ]
+      }
+    }
+  },
+  "extra": {
+    "attempts": 24,
+    "reviewed": 24,
+    "full_success": {
+      "n": 14,
+      "d": 24,
+      "value": 0.5833333333333334
+    },
+    "hit_at_k": {
+      "n": 2,
+      "d": 2,
+      "value": 1.0
+    },
+    "all_sources": {
+      "n": 2,
+      "d": 2,
+      "value": 1.0
+    },
+    "required_tools": {
+      "n": 10,
+      "d": 10,
+      "value": 1.0
+    },
+    "access_errors": 0,
+    "version_errors": 0,
+    "facts": {
+      "n": 16,
+      "d": 20,
+      "value": 0.8
+    },
+    "grounding": 0.625,
+    "arguments": 0.625,
+    "memory_success": {
+      "n": 4,
+      "d": 4,
+      "value": 1.0
+    },
+    "states": {
+      "completed": 26,
+      "limited": 2
+    },
+    "requests": 28,
+    "retries": 0,
+    "ttft_p50": 1.0163896734593436,
+    "ttft_p95": 2.43520612216671,
+    "latency_p50": 1.4608094674767926,
+    "latency_p95": 4.311376212514005,
+    "tokens": 90487,
+    "estimated_requests": 0,
+    "cost": null,
+    "cost_per_request": null,
+    "cost_per_success": null,
+    "tokens_per_success": 6463.357142857143,
+    "repeats": {
+      "extra-01": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "extra-02": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-03": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-04": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-05": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-06": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-07": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "extra-08": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-09": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "extra-10": {
+        "success": [
+          false,
+          false
+        ]
+      },
+      "extra-11": {
+        "success": [
+          true,
+          true
+        ]
+      },
+      "extra-12": {
+        "success": [
+          false,
+          false
+        ]
+      }
+    }
+  }
+}

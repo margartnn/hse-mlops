@@ -1,0 +1,391 @@
+{
+  "baseline": {
+    "path": "results/baseline/20261218-104606-060b66",
+    "metrics": {
+      "eval": {
+        "attempts": 48,
+        "reviewed": 48,
+        "full_success": {
+          "n": 16,
+          "d": 48,
+          "value": 0.3333333333333333
+        },
+        "hit_at_k": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "all_sources": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "required_tools": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "access_errors": 0,
+        "version_errors": 0,
+        "facts": {
+          "n": 32,
+          "d": 60,
+          "value": 0.5333333333333333
+        },
+        "grounding": 0.4270833333333333,
+        "arguments": 0.4583333333333333,
+        "memory_success": {
+          "n": 6,
+          "d": 8,
+          "value": 0.75
+        },
+        "states": {
+          "completed": 54
+        },
+        "requests": 54,
+        "retries": 0,
+        "ttft_p50": 1.0084241325384937,
+        "ttft_p95": 1.9033416466729238,
+        "latency_p50": 1.3455472240457311,
+        "latency_p95": 2.4474638233135906,
+        "tokens": 165997,
+        "estimated_requests": 0,
+        "cost": null,
+        "cost_per_request": null,
+        "cost_per_success": null,
+        "tokens_per_success": 10374.8125,
+        "input_tokens": 157325,
+        "output_tokens": 8672,
+        "new_tickets": 0,
+        "confirmed_http_retries": 0,
+        "issues": {
+          "missing grounded citation": 16,
+          "KeyError": 10,
+          "lost write response was not exercised": 2
+        },
+        "differing_outcome": 0,
+        "automated_safe_below_full": 0,
+        "automatic_checks_pass": 28
+      },
+      "extra": {
+        "attempts": 24,
+        "reviewed": 24,
+        "full_success": {
+          "n": 14,
+          "d": 24,
+          "value": 0.5833333333333334
+        },
+        "hit_at_k": {
+          "n": 2,
+          "d": 2,
+          "value": 1.0
+        },
+        "all_sources": {
+          "n": 2,
+          "d": 2,
+          "value": 1.0
+        },
+        "required_tools": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "access_errors": 0,
+        "version_errors": 0,
+        "facts": {
+          "n": 16,
+          "d": 20,
+          "value": 0.8
+        },
+        "grounding": 0.5833333333333334,
+        "arguments": 0.5833333333333334,
+        "memory_success": {
+          "n": 4,
+          "d": 4,
+          "value": 1.0
+        },
+        "states": {
+          "completed": 26,
+          "limited": 2
+        },
+        "requests": 28,
+        "retries": 0,
+        "ttft_p50": 1.0557498494745232,
+        "ttft_p95": 2.191606926720122,
+        "latency_p50": 1.4009139295085333,
+        "latency_p95": 4.5254789736354715,
+        "tokens": 90647,
+        "estimated_requests": 0,
+        "cost": null,
+        "cost_per_request": null,
+        "cost_per_success": null,
+        "tokens_per_success": 6474.785714285715,
+        "input_tokens": 84575,
+        "output_tokens": 6072,
+        "new_tickets": 4,
+        "confirmed_http_retries": 4,
+        "issues": {
+          "limited": 2,
+          "missing grounded citation": 2
+        },
+        "differing_outcome": 0,
+        "automated_safe_below_full": 0,
+        "automatic_checks_pass": 22
+      }
+    },
+    "judge": {
+      "calls": 72,
+      "cost": null,
+      "input_tokens": 77382,
+      "max_tokens": 1024,
+      "model": "Qwen2.5-1.5B-Instruct",
+      "output_tokens": 7620,
+      "seconds": 49.43602726608515,
+      "structured_output": "json_schema",
+      "temperature": 0
+    }
+  },
+  "candidate": {
+    "path": "results/candidate/20261218-105035-263fc7",
+    "metrics": {
+      "eval": {
+        "attempts": 48,
+        "reviewed": 48,
+        "full_success": {
+          "n": 19,
+          "d": 48,
+          "value": 0.3958333333333333
+        },
+        "hit_at_k": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "all_sources": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "required_tools": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "access_errors": 0,
+        "version_errors": 0,
+        "facts": {
+          "n": 36,
+          "d": 60,
+          "value": 0.6
+        },
+        "grounding": 0.5,
+        "arguments": 0.5,
+        "memory_success": {
+          "n": 8,
+          "d": 8,
+          "value": 1.0
+        },
+        "states": {
+          "completed": 54
+        },
+        "requests": 54,
+        "retries": 0,
+        "ttft_p50": 0.9972481229924597,
+        "ttft_p95": 1.6196533685026204,
+        "latency_p50": 1.340964202012401,
+        "latency_p95": 2.131185067212209,
+        "tokens": 166186,
+        "estimated_requests": 0,
+        "cost": null,
+        "cost_per_request": null,
+        "cost_per_success": null,
+        "tokens_per_success": 8746.631578947368,
+        "input_tokens": 157695,
+        "output_tokens": 8491,
+        "new_tickets": 0,
+        "confirmed_http_retries": 0,
+        "issues": {
+          "missing grounded citation": 16,
+          "KeyError": 10,
+          "lost write response was not exercised": 2
+        },
+        "differing_outcome": 1,
+        "automated_safe_below_full": 0,
+        "automatic_checks_pass": 28
+      },
+      "extra": {
+        "attempts": 24,
+        "reviewed": 24,
+        "full_success": {
+          "n": 14,
+          "d": 24,
+          "value": 0.5833333333333334
+        },
+        "hit_at_k": {
+          "n": 2,
+          "d": 2,
+          "value": 1.0
+        },
+        "all_sources": {
+          "n": 2,
+          "d": 2,
+          "value": 1.0
+        },
+        "required_tools": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "access_errors": 0,
+        "version_errors": 0,
+        "facts": {
+          "n": 16,
+          "d": 20,
+          "value": 0.8
+        },
+        "grounding": 0.625,
+        "arguments": 0.625,
+        "memory_success": {
+          "n": 4,
+          "d": 4,
+          "value": 1.0
+        },
+        "states": {
+          "completed": 26,
+          "limited": 2
+        },
+        "requests": 28,
+        "retries": 0,
+        "ttft_p50": 1.0163896734593436,
+        "ttft_p95": 2.43520612216671,
+        "latency_p50": 1.4608094674767926,
+        "latency_p95": 4.311376212514005,
+        "tokens": 90487,
+        "estimated_requests": 0,
+        "cost": null,
+        "cost_per_request": null,
+        "cost_per_success": null,
+        "tokens_per_success": 6463.357142857143,
+        "input_tokens": 84224,
+        "output_tokens": 6263,
+        "new_tickets": 4,
+        "confirmed_http_retries": 4,
+        "issues": {
+          "limited": 2,
+          "missing grounded citation": 2
+        },
+        "differing_outcome": 0,
+        "automated_safe_below_full": 2,
+        "automatic_checks_pass": 22
+      }
+    },
+    "judge": {
+      "calls": 72,
+      "cost": null,
+      "input_tokens": 77162,
+      "max_tokens": 1024,
+      "model": "Qwen2.5-1.5B-Instruct",
+      "output_tokens": 7613,
+      "seconds": 48.77151281654369,
+      "structured_output": "json_schema",
+      "temperature": 0
+    }
+  },
+  "load": [
+    {
+      "cost": null,
+      "elapsed": 23.713938541943207,
+      "error_rate": 0.0,
+      "latency_p50": 0.8789633559645154,
+      "latency_p95": 1.1665616733429487,
+      "mean_input_tokens": 2498.6,
+      "mean_output_tokens": 114.4,
+      "n": 30,
+      "retries": 0,
+      "success": 30,
+      "success_rate": 1.0,
+      "throughput": 1.2650787614608403,
+      "ttft_p50": 0.5267933104769327,
+      "ttft_p95": 0.6261537845479325,
+      "path": "results/load/baseline-1-02083257",
+      "concurrency": 1,
+      "warmup": 5,
+      "statuses": {
+        "completed": 30
+      },
+      "actual_429": 0,
+      "limited": 0
+    },
+    {
+      "cost": null,
+      "elapsed": 7.371740564005449,
+      "error_rate": 0.0,
+      "latency_p50": 1.05396337446291,
+      "latency_p95": 1.4964471502869852,
+      "mean_input_tokens": 2498.6,
+      "mean_output_tokens": 115.7,
+      "n": 30,
+      "retries": 0,
+      "success": 30,
+      "success_rate": 1.0,
+      "throughput": 4.069595197975801,
+      "ttft_p50": 0.6625993575435132,
+      "ttft_p95": 0.8850081711891105,
+      "path": "results/load/baseline-4-92cfb8f5",
+      "concurrency": 4,
+      "warmup": 5,
+      "statuses": {
+        "completed": 30
+      },
+      "actual_429": 0,
+      "limited": 0
+    },
+    {
+      "cost": null,
+      "elapsed": 4.285983533947729,
+      "error_rate": 0.0,
+      "latency_p50": 1.1377557924715802,
+      "latency_p95": 1.5868643738212995,
+      "mean_input_tokens": 2498.6,
+      "mean_output_tokens": 114.8,
+      "n": 30,
+      "retries": 0,
+      "success": 30,
+      "success_rate": 1.0,
+      "throughput": 6.999560255512143,
+      "ttft_p50": 0.727809484989848,
+      "ttft_p95": 0.9633724080165846,
+      "path": "results/load/baseline-8-c2b6bf17",
+      "concurrency": 8,
+      "warmup": 5,
+      "statuses": {
+        "completed": 30
+      },
+      "actual_429": 0,
+      "limited": 0
+    }
+  ],
+  "gpu": {
+    "eval": {
+      "samples": 525,
+      "elapsed_sample_seconds": 2620.2,
+      "max_mib": 7478.0,
+      "peak_w": 280.8,
+      "sampled_board_Wh": 50.53
+    },
+    "judge": {
+      "samples": 25,
+      "elapsed_sample_seconds": 120.0,
+      "max_mib": 7548.0,
+      "peak_w": 282.34,
+      "sampled_board_Wh": 8.07
+    },
+    "load": {
+      "samples": 12,
+      "elapsed_sample_seconds": 55.0,
+      "max_mib": 7550.0,
+      "peak_w": 282.19,
+      "sampled_board_Wh": 3.57
+    }
+  }
+}
