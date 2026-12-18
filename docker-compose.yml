@@ -1,0 +1,103 @@
+
+name: hse-mlops
+
+x-app: &app
+  image: ${COMPOSE_PROJECT_NAME:-hse-mlops}-app:1
+  build: .
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD}@postgres/nimbus
+    SUPPORT_URL: http://support-service:8001
+    OTEL_URL: http://jaeger:4318/v1/traces
+    CONFIG: ${CONFIG:-baseline}
+  volumes:
+    - ./.cache/model:/work/.cache/model:ro
+    - ./results:/work/results
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.0-pg16@sha256:a132765ec351c65111b5b675928a3a0515a466a40f97277329db8b8209ad8bc9
+    environment:
+      POSTGRES_DB: nimbus
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./app/init.sql:/docker-entrypoint-initdb.d/10-vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nimbus -d nimbus"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+
+  support-service:
+    <<: *app
+    command: ["uvicorn", "service.main:app", "--host", "0.0.0.0", "--port", "8001"]
+
+  agent:
+    <<: *app
+    ports:
+      - "127.0.0.1:${AGENT_PORT:-18086}:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      support-service:
+        condition: service_started
+      jaeger:
+        condition: service_started
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.65.0@sha256:12fa17a231abded2c3b5b715bd252a043678495c588cbe772173991fbdcdf7c8
+    environment:
+      SPAN_STORAGE_TYPE: badger
+      BADGER_EPHEMERAL: "false"
+      BADGER_DIRECTORY_VALUE: /badger/data
+      BADGER_DIRECTORY_KEY: /badger/key
+      COLLECTOR_OTLP_ENABLED: "true"
+    user: "0:0"
+    volumes:
+      - traces:/badger
+    ports:
+      - "127.0.0.1:${JAEGER_PORT:-18686}:16686"
+
+  llm:
+    profiles: [local]
+    image: vllm/vllm-openai:v0.32.0@sha256:befccf0e7e4089aa23926bb6f887a85c0d46c2a99e6de5c5ffdf5cb7957c5b34
+    gpus: all
+    shm_size: 1gb
+    environment:
+      HF_HUB_OFFLINE: "1"
+      VLLM_NO_USAGE_STATS: "1"
+    volumes:
+      - ./.cache/llm:/model:ro
+    command:
+      - /model
+      - --served-model-name
+      - Qwen2.5-1.5B-Instruct
+      - --max-model-len
+      - "16384"
+      - --max-num-seqs
+      - "8"
+      - --gpu-memory-utilization
+      - "0.68"
+      - --dtype
+      - half
+      - --enforce-eager
+      - --enable-auto-tool-choice
+      - --tool-call-parser
+      - hermes
+      - --generation-config
+      - vllm
+
+volumes:
+  pgdata:
+  traces:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${NIMBUS_SUBNET:-10.237.87.0/27}
